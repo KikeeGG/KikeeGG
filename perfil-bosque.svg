@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1085" width="820" height="1085">
 
-  <!--
-    PERFIL DE GITHUB
-    Para cambiar un texto, edita lo que hay entre > y < en las líneas de abajo.
-    Lo que sigue a "NO TOCAR" son la foto, los iconos y la letra.
-  -->
-
   <title>Enrique González</title>
 
   <style>
@@ -83,9 +77,6 @@
   <text class="texto" x="410" y="995"><tspan class="fuerte">Salesforce</tspan> · prácticas en ki-Works (60 h, mayo de 2026)</text>
   <text class="texto" x="410" y="1022"><tspan class="fuerte">E-commerce y marketing digital</tspan> · Tizia Cosmetics (3 meses)</text>
   <text class="texto" x="410" y="1049"><tspan class="fuerte">Pedidos e inventario</tspan> · Futbol Emotion (3 meses)</text>
-
-
-  <!-- ============ NO TOCAR DE AQUÍ PARA ABAJO ============ -->
 
   <defs id="datos">
     <!-- Filtro negro: más fuerte arriba (0.6) que abajo (0.4) -->
