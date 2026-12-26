@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**KikeeGG/KikeeGG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=header&text=Enrique%20Gonz%C3%A1lez&fontSize=42&fontColor=fff&fontAlignY=38" width="100%" alt="Enrique González" />
 
-Here are some ideas to get you started:
+### Lenguajes
+<img src="https://skillicons.dev/icons?i=java,python,php,js,cs" alt="Java, Python, PHP, JavaScript, C#" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend y frontend
+<img src="https://skillicons.dev/icons?i=spring,html,css,bootstrap,astro" alt="Spring Boot, HTML5, CSS3, Bootstrap, Astro" />
+
+### Bases de datos
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL, MongoDB" />
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" height="48" alt="Oracle Database" />
+
+### Móvil y videojuegos
+<img src="https://skillicons.dev/icons?i=androidstudio,unity" alt="Android Studio, Unity" />
+
+### Herramientas
+<img src="https://skillicons.dev/icons?i=git,github,idea,eclipse,vscode,figma" alt="Git, GitHub, IntelliJ IDEA, Eclipse, Visual Studio Code, Figma" />
+
+</div>
